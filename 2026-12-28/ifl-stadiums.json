@@ -1,0 +1,78 @@
+{
+  "format": "ifl-stadiums",
+  "version": 1,
+  "exportedAt": "2026-12-28T18:59:37.292Z",
+  "stadiums": {
+    "MIS": {
+      "name": "Alloy Field",
+      "town": "Miskauga"
+    },
+    "LAI": {
+      "name": "Maeve Golden Stadium",
+      "town": "New Shelby"
+    },
+    "GHB": {
+      "name": "Unicellular Stadium",
+      "town": "Greene Hill"
+    },
+    "PAR": {
+      "name": "Olympia Stadium",
+      "town": "Dennison"
+    },
+    "DEN": {
+      "name": "Spearhead-Camdyn Field",
+      "town": "Dennison"
+    },
+    "KYL": {
+      "name": "Kyleton Stadium",
+      "town": "Kyleton"
+    },
+    "ASH": {
+      "name": "Enigma-Turing Field",
+      "town": "Ashford"
+    },
+    "ARG": {
+      "name": "Argyros Stadium",
+      "town": "Argiroupolis"
+    },
+    "NSO": {
+      "name": "Skyfield Stadium",
+      "town": "New Southington"
+    },
+    "NWT": {
+      "name": "Stoneridge Stadium",
+      "town": "Newtown"
+    },
+    "NDM": {
+      "name": "Miller Field",
+      "town": "Kennedy Park"
+    },
+    "OC1": {
+      "name": "Falcon Field",
+      "town": "Fillmore Park"
+    },
+    "CAP": {
+      "name": "Pilot Field",
+      "town": "Capitalopolis"
+    },
+    "TRO": {
+      "name": "Trojan Stadium",
+      "town": "Fillmore Park"
+    },
+    "BRE": {
+      "name": "Brewer Stadium",
+      "town": "Brewstown"
+    }
+  },
+  "homeAt": {
+    "MON": "GHB",
+    "BRV": "NSO",
+    "SEA": "ASH",
+    "NSH": "MIS",
+    "ORD": "MIS",
+    "OE1": "NWT",
+    "OE2": "NWT",
+    "WES": "CAP",
+    "RE2": "GHB"
+  }
+}
