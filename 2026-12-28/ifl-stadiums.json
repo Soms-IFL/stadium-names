@@ -1,7 +1,7 @@
 {
   "format": "ifl-stadiums",
   "version": 1,
-  "exportedAt": "2026-12-28T18:59:37.292Z",
+  "exportedAt": "2026-12-28T19:16:57.170Z",
   "stadiums": {
     "MIS": {
       "name": "Alloy Field",
@@ -68,7 +68,7 @@
     "MON": "GHB",
     "BRV": "NSO",
     "SEA": "ASH",
-    "NSH": "MIS",
+    "NSH": "LAI",
     "ORD": "MIS",
     "OE1": "NWT",
     "OE2": "NWT",
